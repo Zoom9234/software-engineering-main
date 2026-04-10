@@ -23,7 +23,7 @@
   // Full title of your project
   title_long: "Software-Engineering I",
   // Shortened title, which is displayed in the header on every page
-  title_short: "Rekursives Barcode-Parsing mittels Regex",
+  title_short: "Software-Engineering I",
   // The type of your project
   thesis_type: "Programmentwurf
 TINF24B1
